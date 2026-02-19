@@ -1,0 +1,17 @@
+svg{
+    max-width: 60px;
+    fill: crimson;
+}
+#dot{
+    fill: black;
+}
+svg:hover{
+    fill: lightcoral;
+    transform:scale(1.1);
+    transition: all 0.5s ease;
+
+}
+#dot:hover{
+    fill: grey;
+    transform:scale(1.1);
+}
